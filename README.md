@@ -36,11 +36,6 @@ Some days the job title should read *AI Factory Facility Manager*.
 **[dscom](https://github.com/dspace-group/dscom)**: exports .NET assemblies to COM type libraries,
 a replacement for `tlbexp.exe` and `TypeLibConverter`. Maintainer.
 
-### Background
-
-iSAQB CPSA-F and SWARC4AI (architecture for AI systems) · CKAD ·
-founder of the .NET User Group Paderborn · speaker at dotnet Cologne
-
 [LinkedIn](https://linkedin.com/in/mark-lechtermann)
 
 ### Skills
